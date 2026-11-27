@@ -18,14 +18,14 @@ function AboutPage() {
             <p>
               <a href="https://www.nikoohome10.in/"><strong>Nikoo Homes 10</strong></a> is a proposed apartment development within
               Bhartiya City township in Thanisandra, North Bangalore. The
-              project information currently available describes an
-              approximately 8-acre site with 580 apartments across four towers
-              and a stated structure of ground plus 35 floors (G+35). Planned
-              home choices include 2, 2.5, 3 and 4 BHK configurations.
+              project information currently available describes a
+              6.8-acre site with 580 apartments across four towers and a
+              stated structure of 2B+G+24. Planned home choices include
+              Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations.
             </p>
             <p>
-              The indicative starting price currently published for a 2 BHK
-              home is ₹1.45 crore onwards. This is a starting reference, not a
+              The supplied starting price for a Studio home is ₹1.45 crore
+              onwards. This is a starting reference, not a
               final offer: apartment size, floor, tower, availability and
               applicable charges can affect the final cost. Confirm every
               project detail using the latest official documents before making
@@ -40,12 +40,12 @@ function AboutPage() {
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {[
                 ["Project location", "Bhartiya City, Thanisandra"],
-                ["Development area", "Approximately 8 acres"],
+                ["Development area", "6.8 acres"],
                 ["Planned apartments", "580"],
                 ["Residential towers", "4"],
-                ["Stated tower structure", "Ground + 35 floors (G+35)"],
-                ["Apartment configurations", "2, 2.5, 3 and 4 BHK"],
-                ["Indicative starting price", "₹1.45 crore onwards for 2 BHK"],
+                ["Stated tower structure", "2B + G + 24"],
+                ["Apartment configurations", "Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK"],
+                ["Indicative starting price", "₹1.45 crore onwards for Studio"],
               ].map(([label, value]) => (
                 <div key={label} className="rounded-lg bg-gray-50 p-4">
                   <p className="text-sm text-gray-600">{label}</p>
@@ -65,7 +65,7 @@ function AboutPage() {
               Apartment options for different household needs
             </h2>
             <p>
-              The stated 2, 2.5, 3 and 4 BHK range gives homebuyers several
+              The stated Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK range gives homebuyers several
               configurations to compare, from compact household layouts to
               larger homes. The right choice depends on the approved floor
               plan, usable area, room arrangement, budget and intended use.

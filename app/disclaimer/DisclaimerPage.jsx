@@ -28,9 +28,9 @@ function DisclaimerPage() {
               <p>
                 Project facts published on this website are based on information
                 available to the website when the content was prepared. For
-                example, some pages may describe an approximately 8-acre
-                development with four towers, a stated G+35 structure and 580
-                apartments, with 2, 2.5, 3 and 4 BHK configurations. These
+                example, some pages may describe a 6.8-acre development with
+                four towers, a stated 2B+G+24 structure and 580 apartments,
+                with Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations. These
                 descriptions are indicative and may be revised, clarified or
                 superseded by official project documents. They should not be
                 treated as a representation or warranty.

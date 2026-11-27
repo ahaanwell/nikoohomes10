@@ -4,7 +4,7 @@ import AboutPage from "./AboutPage";
 const PATH = "/about";
 const TITLE = "About Nikoo Homes 10 | Bhartiya City, Thanisandra";
 const DESCRIPTION =
-  "About Nikoo Homes 10 at Bhartiya City, Thanisandra: proposed 8-acre development, 580 apartments, four towers, 2, 2.5, 3 and 4 BHK homes, and key buyer checks.";
+  "About Nikoo Homes 10 at Bhartiya City, Thanisandra: proposed 6.8-acre development, 580 apartments, four towers, Studio to 4.5 BHK homes and key buyer checks.";
 
 export const metadata = buildMetadata({
   title: TITLE,

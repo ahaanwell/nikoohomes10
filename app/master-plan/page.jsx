@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import MasterPlanPage from "./MasterPlanPage";
 
 const PATH = "/master-plan";
-const TITLE = "Nikoo Homes 10 Master Plan | 8 Acres, Four Towers";
+const TITLE = "Nikoo Homes 10 Master Plan – Tower Layout & Site Plan";
 const DESCRIPTION =
-  "Explore the proposed Nikoo Homes 10 master plan in Bhartiya City, Thanisandra. Available information describes an 8-acre residential development with 580 apartments across four G+35 towers; verify final plans with the developer.";
+  "Explore the Nikoo Homes 10 master plan in Thanisandra, North Bangalore. View the 6.8-acre layout, four residential towers and planned site arrangement.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -13,34 +13,41 @@ export const metadata = buildMetadata({
   path: PATH,
   keywords: [
     "Nikoo Homes 10 master plan",
-    "Nikoo Homes 10 site layout",
-    "Nikoo Homes 10 8 acre master plan",
-    "Nikoo Homes 10 residential towers",
-    "Nikoo Homes 10 four towers",
-    "Nikoo Homes 10 580 apartments",
-    "Nikoo Homes 10 apartment master plan",
+    "Nikoo Homes 10 tower layout",
+    "Nikoo Homes 10 site plan",
+    "Nikoo Homes 10 6.8 acre layout",
+    "Nikoo Homes 10 four residential towers",
+    "Nikoo Homes 10 2B G 24 tower structure",
+    "Nikoo Homes 10 internal roads and access",
+    "Nikoo Homes 10 open spaces and common areas",
+    "Nikoo Homes 10 parking and amenity layout",
     "Nikoo Homes 10 Thanisandra",
-    "North Bangalore township layout",
+    "Thanisandra North Bangalore master plan",
+    "Bhartiya City Township residential layout",
   ],
-  images: [{ ...IMAGES.masterPlan, alt: "Proposed master plan of Nikoo Homes 10 at Thanisandra, Bangalore" }],
+  images: [{ ...IMAGES.masterPlan, alt: "Nikoo Homes 10 master plan tower layout and site plan in Thanisandra, North Bangalore" }],
 });
 
 const FAQS = [
   [
-    "What is the total land area of Nikoo Homes 10?",
-    "Available project information describes an approximately 8-acre residential development.",
+    "What does the Nikoo Homes 10 master plan show?",
+    "The master plan gives an overall view of the proposed site organisation, tower positioning, internal access, common areas and planned spaces. Confirm specific locations and dimensions in the latest applicable project drawings.",
   ],
   [
-    "How many towers are included in the master plan?",
-    "Available project information describes four residential towers with a stated G+35 structure.",
+    "How large is the Nikoo Homes 10 site?",
+    "The project information describes an approximately 6.8-acre site within Bhartiya City Township in Thanisandra, North Bangalore.",
   ],
   [
-    "How many apartments are planned?",
-    "Available project information describes 580 apartments across the development.",
+    "How many towers are planned and what is their stated structure?",
+    "The project is described as having four residential towers, each with a stated structure of two basements, a ground floor and 24 upper floors (2B+G+24). Verify the current approved plans.",
   ],
   [
-    "What apartment configurations are planned?",
-    "The stated configurations are 2, 2.5, 3 and 4 BHK apartments. Verify final layouts and availability with the developer.",
+    "Can I use the master plan to check tower positions, access and parking?",
+    "The applicable site and basement plans should be used to review tower locations, entry and exit points, internal circulation and parking access. Confirm the specific apartment and parking allocation separately.",
+  ],
+  [
+    "Is the Nikoo Homes 10 master plan final?",
+    "The page describes proposed project information. Request the latest developer-issued drawing and verify it against applicable approved plans and statutory documents before booking.",
   ],
 ];
 

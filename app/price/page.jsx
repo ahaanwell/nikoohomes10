@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import PricePage from "./PricePage";
 
 const PATH = "/price";
-const TITLE = "Nikoo Homes 10 Price | 2, 2.5, 3 & 4 BHK, Thanisandra";
+const TITLE = "Nikoo Homes 10 Price | Studio to 4.5 BHK, Thanisandra";
 const DESCRIPTION =
-  "Check the Nikoo Homes 10 price in Thanisandra: 2 BHK apartments start at ₹1.45 Cr onwards; prices and sizes for 2.5, 3 and 4 BHK homes are available on request. Verify the latest cost sheet.";
+  "Nikoo Homes 10 in Thanisandra: Studio price from ₹1.45 Cr* onwards. Sizes for all layouts and prices for 1, 2, 3, 3.5, 4 and 4.5 BHK are on request.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -13,12 +13,17 @@ export const metadata = buildMetadata({
   path: PATH,
   keywords: [
     "Nikoo Homes 10 price list",
+    "Nikoo Homes 10 price list Bangalore",
     "Nikoo Homes 10 apartment price",
-    "Nikoo Homes 10 price per square foot",
+    "Nikoo Homes 10 total cost",
+    "Nikoo Homes 10 cost sheet",
+    "Nikoo Homes 10 Studio price",
+    "Nikoo Homes 10 1 BHK price",
     "Nikoo Homes 10 2 BHK price",
-    "Nikoo Homes 10 2.5 BHK price",
     "Nikoo Homes 10 3 BHK price",
+    "Nikoo Homes 10 3.5 BHK price",
     "Nikoo Homes 10 4 BHK price",
+    "Nikoo Homes 10 4.5 BHK price",
     "Nikoo Homes 10 apartment sizes",
     "Nikoo Homes 10 price Thanisandra",
     "North Bangalore apartment prices",
@@ -29,11 +34,15 @@ export const metadata = buildMetadata({
 const FAQS = [
   [
     "What is the starting price of Nikoo Homes 10?",
-    "The supplied indicative starting price is ₹1.45 Cr onwards for a 2 BHK apartment. Prices for 2.5, 3 and 4 BHK apartments are available on request.",
+    "The supplied starting price is ₹1.45 Cr onwards for a Studio apartment. Prices for 1, 2, 3, 3.5, 4 and 4.5 BHK apartments are available on request.",
   ],
   [
     "What is the price of a 2 BHK apartment in Nikoo Homes 10?",
-    "The indicative starting price for a 2 BHK apartment is ₹1.45 Cr onwards. Confirm the unit size, availability and final price with the latest cost sheet.",
+    "The 2 BHK price is available on request. The supplied starting price of ₹1.45 Cr onwards applies to Studio apartments. Confirm unit size, availability and final pricing with the latest cost sheet.",
+  ],
+  [
+    "What is the starting price for a Studio apartment?",
+    "The supplied starting price for a Studio apartment is ₹1.45 Cr onwards. Verify current availability, unit size and the complete cost with the latest price sheet.",
   ],
   [
     "What is the price of a 3 BHK apartment?",

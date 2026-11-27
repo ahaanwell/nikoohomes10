@@ -4,7 +4,7 @@ import ContactPage from "./ContactPage";
 const PATH = "/contact";
 const TITLE = "Contact Nikoo Homes 10 | Price, Brochure & Site Visit";
 const DESCRIPTION =
-  "Contact the Nikoo Homes 10 enquiry team at +91 7899094424 for current pricing, 2, 2.5, 3 and 4 BHK details, a brochure or a site visit at Bhartiya City, Thanisandra.";
+  "Contact the Nikoo Homes 10 enquiry team at +91 7899094424 for current pricing, Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK details, a brochure or a site visit at Bhartiya City, Thanisandra.";
 
 export const metadata = buildMetadata({
   title: TITLE,

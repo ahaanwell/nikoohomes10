@@ -5,16 +5,22 @@ import FloorPlanClient from "./FloorPlanClient";
 
 const floorPlans = [
   {
-    id: 1,
-    label: "2 BHK Floor Plan",
-    image: "./images/floorplans/2bhk.webp",
-    alt: "Nikoo Homes 10 2 BHK floor plan",
+    id: 0,
+    label: "Studio Floor Plan",
+    image: "./images/floorplans/studio.webp",
+    alt: "Nikoo Homes 10 Studio floor plan",
+  },
+  {
+    id: 0,
+    label: "1 BHK Floor Plan",
+    image: "./images/floorplans/1bhk.webp",
+    alt: "Nikoo Homes 10 1 BHK floor plan",
   },
   {
     id: 2,
-    label: "2.5 BHK Floor Plan",
-    image: "./images/floorplans/2.5bhk.webp",
-    alt: "Nikoo Homes 10 2.5 BHK floor plan",
+    label: "2 BHK Floor Plan",
+    image: "./images/floorplans/2bhk.webp",
+    alt: "Nikoo Homes 10 2 BHK floor plan",
   },
   {
     id: 3,
@@ -24,9 +30,21 @@ const floorPlans = [
   },
   {
     id: 4,
+    label: "3.5 BHK Floor Plan",
+    image: "./images/floorplans/3.5bhk.webp",
+    alt: "Nikoo Homes 10 3.5 BHK floor plan",
+  },
+  {
+    id: 5,
     label: "4 BHK Floor Plan",
     image: "./images/floorplans/4bhk.webp",
     alt: "Nikoo Homes 10 4 BHK floor plan",
+  },
+  {
+    id: 6,
+    label: "4.5 BHK Floor Plan",
+    image: "./images/floorplans/4.5bhk.webp",
+    alt: "Nikoo Homes 10 4.5 BHK floor plan",
   },
 ];
 
@@ -52,11 +70,11 @@ export default function FloorPlanSection() {
 <div className="space-y-6 text-gray-800 mb-6">
   <section className="space-y-4">
     <p className="text-base leading-relaxed">
-      The <IntLink href="/floor-plan" className="font-semibold"><strong>Nikoo Homes 10 floor plans</strong></IntLink> cover the proposed 2, 2.5, 3 and 4 BHK apartments within Bhartiya City township in Thanisandra, North Bangalore. The residential development is described as approximately 8 acres with four towers and a stated structure of G+35 floors.
+      The <IntLink href="/floor-plan" className="font-semibold"><strong>Nikoo Homes 10 floor plans</strong></IntLink> cover the proposed Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartments within Bhartiya City township in Thanisandra, North Bangalore. The residential development is described as 6.8 acres with four towers and a stated structure of 2B+G+24.
     </p>
 
     <p className="text-base leading-relaxed">
-      The apartment configurations are designed to accommodate different family requirements, from compact residential arrangements to larger homes with additional living space. Each residence is planned with two balconies and bay windows, adding outdoor access and opportunities for natural light within the living spaces.
+      The apartment configurations are designed to accommodate different family requirements, from compact residential arrangements to larger homes with additional living space. The supplied details specify two balconies in 3.5 and 4 BHK homes; confirm the final layout and bay window details in the approved drawings.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -97,7 +115,7 @@ export default function FloorPlanSection() {
     <h3 className="text-xl font-bold">Nikoo Homes 10 Apartment Configurations</h3>
 
     <p className="text-base leading-relaxed">
-      The project offers four residential configurations, with different layouts intended for varying household sizes and lifestyle preferences.
+      The project lists seven residential configurations, with different layouts intended for varying household sizes and lifestyle preferences.
     </p>
 
     <div className="overflow-x-auto">
@@ -111,30 +129,22 @@ export default function FloorPlanSection() {
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td className="border border-gray-300 px-4 py-3">2 BHK</td>
-            <td className="border border-gray-300 px-4 py-3">2 Bedrooms, Hall &amp; Kitchen</td>
-            <td className="border border-gray-300 px-4 py-3">On Request</td>
-            <td className="border border-gray-300 px-4 py-3">₹1.45 Cr* onwards</td>
-          </tr>
-          <tr>
-            <td className="border border-gray-300 px-4 py-3">2.5 BHK</td>
-            <td className="border border-gray-300 px-4 py-3">2 Bedrooms, Additional Half Room, Hall &amp; Kitchen</td>
-            <td className="border border-gray-300 px-4 py-3">On Request</td>
-            <td className="border border-gray-300 px-4 py-3">On Request</td>
-          </tr>
-          <tr>
-            <td className="border border-gray-300 px-4 py-3">3 BHK</td>
-            <td className="border border-gray-300 px-4 py-3">3 Bedrooms, Hall &amp; Kitchen</td>
-            <td className="border border-gray-300 px-4 py-3">On Request</td>
-            <td className="border border-gray-300 px-4 py-3">On Request</td>
-          </tr>
-          <tr>
-            <td className="border border-gray-300 px-4 py-3">4 BHK</td>
-            <td className="border border-gray-300 px-4 py-3">4 Bedrooms, Hall &amp; Kitchen</td>
-            <td className="border border-gray-300 px-4 py-3">On Request</td>
-            <td className="border border-gray-300 px-4 py-3">On Request</td>
-          </tr>
+          {[
+            ["Studio", "On Request", "₹1.45 Cr* onwards"],
+            ["1 BHK", "On Request", "On Request"],
+            ["2 BHK", "On Request", "On Request"],
+            ["3 BHK", "On Request", "On Request"],
+            ["3.5 BHK", "On Request", "On Request"],
+            ["4 BHK", "On Request", "On Request"],
+            ["4.5 BHK", "On Request", "On Request"],
+          ].map(([type, size, price]) => (
+            <tr key={type}>
+              <td className="border border-gray-300 px-4 py-3">{type}</td>
+              <td className="border border-gray-300 px-4 py-3">Floor plan and layout on request</td>
+              <td className="border border-gray-300 px-4 py-3">{size}</td>
+              <td className="border border-gray-300 px-4 py-3">{price}</td>
+            </tr>
+          ))}
         </tbody>
       </table>
     </div>
@@ -146,13 +156,13 @@ export default function FloorPlanSection() {
     <h3 className="text-xl font-bold">2 BHK Floor Plan</h3>
 
     <p className="text-base leading-relaxed">
-      The 2 BHK apartments are suitable for couples, small families and buyers looking for a practical residential arrangement. The configuration includes two bedrooms, a living area, kitchen and supporting spaces. With two balconies and bay windows, the homes are planned to incorporate additional openings and outdoor access.
+      The 2 BHK apartments are suitable for couples, small families and buyers looking for a practical residential arrangement. The configuration includes two bedrooms, a living area, kitchen and supporting spaces. Confirm the specific balcony and bay window details against the approved plan.
     </p>
 
-    <h3 className="text-xl font-bold">2.5 BHK Floor Plan</h3>
+    <h3 className="text-xl font-bold">3.5 BHK Floor Plan</h3>
 
     <p className="text-base leading-relaxed">
-      The 2.5 BHK configuration offers an additional half-room alongside two regular bedrooms. This extra space can be useful for a home office, study room, children's activity area or additional storage, depending on the final layout and room dimensions.
+      A 3.5 BHK configuration is listed for the project. Its room arrangement, area and availability should be confirmed using the current official floor plan. The supplied project details specify two balconies for 3.5 BHK homes.
     </p>
 
     <h3 className="text-xl font-bold">3 BHK Floor Plan</h3>
@@ -176,10 +186,10 @@ export default function FloorPlanSection() {
     </p>
 
     <ul className="list-disc space-y-2 pl-6">
-      <li><strong>Two Balconies:</strong> Each home is planned with two balconies, providing additional outdoor areas for relaxation and everyday use.</li>
+      <li><strong>Two Balconies:</strong> The supplied details specify two balconies in 3.5 and 4 BHK homes; confirm final layouts against approved drawings.</li>
       <li><strong>Bay Windows:</strong> The apartments feature bay windows, adding architectural character and allowing natural light into interior spaces.</li>
-      <li><strong>Multiple Configurations:</strong> Buyers can choose from 2, 2.5, 3 and 4 BHK layouts based on their space requirements.</li>
-      <li><strong>High-Rise Residential Planning:</strong> Four towers with a G+35 structure accommodate the project's residential inventory.</li>
+      <li><strong>Multiple Configurations:</strong> Buyers can enquire about Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK layouts.</li>
+      <li><strong>High-Rise Residential Planning:</strong> Four towers with a 2B+G+24 structure accommodate the project's residential inventory.</li>
       <li><strong>Functional Living Spaces:</strong> The different configurations provide dedicated bedroom areas alongside shared living and kitchen spaces.</li>
     </ul>
   </section>
@@ -214,9 +224,10 @@ export default function FloorPlanSection() {
 
     <ul className="list-disc space-y-2 pl-6">
       <li><strong>2 BHK:</strong> Suitable for couples, small families and buyers seeking a two-bedroom home.</li>
-      <li><strong>2.5 BHK:</strong> Worth considering for households that need an additional study or flexible-use room.</li>
+      <li><strong>Studio and 1 BHK:</strong> Compare compact options using the official area statement and floor plan.</li>
+      <li><strong>3.5 BHK:</strong> Review the additional room arrangement and the two balconies stated in the supplied details.</li>
       <li><strong>3 BHK:</strong> A practical option for families requiring three separate bedrooms.</li>
-      <li><strong>4 BHK:</strong> Suitable for larger families looking for additional private and shared living space.</li>
+      <li><strong>4 and 4.5 BHK:</strong> Compare larger layouts, noting the supplied details specify two balconies for 4 BHK homes.</li>
     </ul>
   </section>
 

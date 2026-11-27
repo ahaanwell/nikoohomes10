@@ -24,11 +24,11 @@ export default function MasterPlanSection() {
 <div className="space-y-6 text-gray-800 mb-6">
   <section className="space-y-4">
     <p className="text-base leading-relaxed">
-      The <IntLink href="/master-plan" className="font-semibold"><strong>Nikoo Homes 10 master plan</strong></IntLink> is described as an approximately 8-acre residential development within Bhartiya City township, Thanisandra, Bangalore. Available information describes four towers and 580 apartments, with a stated tower configuration of G+35 floors. Confirm the final layout, landscaped areas and facilities from approved project documents.
+      The <IntLink href="/master-plan" className="font-semibold"><strong>Nikoo Homes 10 master plan</strong></IntLink> is described as a 6.8-acre residential development within Bhartiya City township, Thanisandra, Bangalore. Available information describes four towers and 580 apartments, with a stated structure of 2B+G+24. Confirm the final layout, landscaped areas and facilities from approved project documents.
     </p>
 
     <p className="text-base leading-relaxed">
-      The master plan is intended to accommodate different apartment configurations, including 2, 2.5, 3 and 4 BHK homes, while incorporating lifestyle amenities within the residential premises. Features such as a clubhouse, children's play areas, sports facilities, gymnasium and parking infrastructure are planned to support the everyday needs of residents.
+      The master plan is intended to accommodate Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK homes, while incorporating lifestyle amenities within the residential premises. Features such as a clubhouse, children's play areas, sports facilities, gymnasium and parking infrastructure are planned to support the everyday needs of residents.
     </p>
   </section>
 </div>
@@ -60,10 +60,10 @@ export default function MasterPlanSection() {
     <h3 className="text-xl font-bold">Nikoo Homes 10 Master Plan Highlights</h3>
 
     <ul className="list-disc space-y-2 pl-6">
-      <li><strong>8-Acre Development:</strong> A residential layout spread across approximately 8 acres within the larger Bhartiya City township.</li>
-      <li><strong>Four Residential Towers:</strong> The project features four high-rise buildings planned with a ground floor and 35 upper floors.</li>
+      <li><strong>6.8-Acre Development:</strong> A residential layout spread across 6.8 acres within the larger Bhartiya City township.</li>
+      <li><strong>Four Residential Towers:</strong> The project features four high-rise buildings planned with a 2B+G+24 structure.</li>
       <li><strong>580 Apartments:</strong> A residential community comprising 580 homes across multiple apartment configurations.</li>
-      <li><strong>2 to 4 BHK Layouts:</strong> The development includes 2, 2.5, 3 and 4 BHK apartments to accommodate varying household needs.</li>
+      <li><strong>Multiple Apartment Layouts:</strong> The development lists Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartments to accommodate varying household needs.</li>
       <li><strong>Landscaped Outdoor Spaces:</strong> Planned green areas and open spaces complement the residential towers and amenity zones.</li>
       <li><strong>Clubhouse and Recreation:</strong> A dedicated clubhouse with lifestyle facilities designed for social interaction, fitness and leisure.</li>
       <li><strong>Sports and Fitness Facilities:</strong> Indoor and outdoor sporting areas, a gymnasium and recreational spaces form part of the proposed amenity offering.</li>
@@ -197,7 +197,7 @@ export default function MasterPlanSection() {
     </p>
 
     <p className="text-base leading-relaxed">
-      The residential master plan combines high-rise living, shared recreational infrastructure and outdoor spaces within a dedicated 8-acre development. Its placement within the township adds another dimension to everyday convenience, extending beyond the facilities available within the apartment complex itself.
+      The residential master plan combines high-rise living, shared recreational infrastructure and outdoor spaces within a dedicated 6.8-acre development. Its placement within the township adds another dimension to everyday convenience, extending beyond the facilities available within the apartment complex itself.
     </p>
   </section>
 </div>

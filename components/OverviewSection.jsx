@@ -29,7 +29,7 @@ export default function OverviewSection() {
     <p className="text-base leading-relaxed">
       <IntLink href="/" className="font-semibold"><strong>Nikoo Homes 10</strong></IntLink> is a proposed residential apartment development by{" "}
       <ExtLink href="https://bhartiyacity.com/" className="font-semibold"><strong>Bhartiya City</strong></ExtLink>, located within the township in{" "}
-      <ExtLink href="https://en.wikipedia.org/wiki/Thanisandra" className="font-semibold"><strong>Thanisandra</strong></ExtLink>, <strong>North Bangalore</strong>. Spread across approximately <strong>8 acres</strong>, the project is planned with <strong>4 high-rise residential towers</strong> and <strong>580 apartments</strong>. The stated tower structure is ground plus 35 floors (G+35), with <strong>2, 2.5, 3 and 4 BHK apartments</strong>. The indicative starting price is <strong>₹1.45 crore onwards</strong> for a 2 BHK residence.
+      <ExtLink href="https://en.wikipedia.org/wiki/Thanisandra" className="font-semibold"><strong>Thanisandra</strong></ExtLink>, <strong>North Bangalore</strong>. Spread across <strong>6.8 acres</strong>, the project is planned with <strong>4 high-rise residential towers</strong> and <strong>580 apartments</strong>. The stated structure is <strong>2B+G+24</strong>, with <strong>Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartments</strong>. The supplied starting price is <strong>₹1.45 crore onwards</strong> for a Studio residence.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -44,14 +44,14 @@ export default function OverviewSection() {
       <li><strong>Project Type:</strong> Premium Residential Apartments by Bhartiya City</li>
       <li><strong>Location:</strong> Bhartiya City Township, Thanisandra, North Bangalore</li>
       <li><strong>Project Stage:</strong> New Launch</li>
-      <li><strong>Land Area:</strong> Approximately 8 acres</li>
-      <li><strong>Unit Types:</strong> 2, 2.5, 3 &amp; 4 BHK apartments</li>
+      <li><strong>Land Area:</strong> 6.8 acres</li>
+      <li><strong>Unit Types:</strong> Studio, 1, 2, 3, 3.5, 4 &amp; 4.5 BHK apartments</li>
       <li><strong>Total Units:</strong> 580 residential apartments</li>
       <li><strong>Total Towers:</strong> 4 high-rise residential towers</li>
-      <li><strong>Tower Structure:</strong> Ground Floor + 35 Upper Floors (G+35)</li>
+      <li><strong>Tower Structure:</strong> 2B + G + 24</li>
       <li><strong>Total Blocks:</strong> Details awaited</li>
       <li><strong>Apartment Sizes:</strong> On request</li>
-      <li><strong>Starting Price:</strong> ₹1.45 crore onwards</li>
+      <li><strong>Starting Price:</strong> ₹1.45 crore onwards for Studio</li>
       <li><strong>RERA Status:</strong> Applied</li>
       <li><strong>Possession Date:</strong> Details awaited</li>
       <li><strong>Developer:</strong> Bhartiya City</li>
@@ -62,10 +62,13 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">Unit Sizes &amp; Pricing</h3>
 
     <ul className="list-disc space-y-2 pl-6">
-      <li><strong>2 BHK Apartments:</strong> Size on request | Starting at ₹1.45 crore onwards</li>
-      <li><strong>2.5 BHK Apartments:</strong> Size and price on request</li>
-      <li><strong>3 BHK Apartments:</strong> Size and price on request</li>
-      <li><strong>4 BHK Apartments:</strong> Size and price on request</li>
+      <li><strong>Studio:</strong> Size on request | ₹1.45 crore onwards</li>
+      <li><strong>1 BHK:</strong> Size and price on request</li>
+      <li><strong>2 BHK:</strong> Size and price on request</li>
+      <li><strong>3 BHK:</strong> Size and price on request</li>
+      <li><strong>3.5 BHK:</strong> Size and price on request</li>
+      <li><strong>4 BHK:</strong> Size and price on request</li>
+      <li><strong>4.5 BHK:</strong> Size and price on request</li>
     </ul>
   </section>
 
@@ -78,12 +81,12 @@ export default function OverviewSection() {
 
     <ul className="list-disc space-y-2 pl-6">
       <li><strong>Prime Township Address:</strong> Located within Bhartiya City, Thanisandra, the project offers access to an established township environment with residential, retail and lifestyle destinations nearby.</li>
-      <li><strong>8-Acre Residential Development:</strong> The development is planned across approximately 8 acres, providing a dedicated residential setting with four high-rise towers.</li>
+      <li><strong>6.8-Acre Residential Development:</strong> The development is planned across 6.8 acres, providing a dedicated residential setting with four high-rise towers.</li>
       <li><strong>580 Planned Apartments:</strong> With 580 residential homes distributed across four towers, the project offers multiple apartment configurations for different household requirements.</li>
-      <li><strong>Four High-Rise Towers:</strong> The development features four towers with a G+35 floor structure, creating a vertical residential community within the township.</li>
-      <li><strong>Multiple Apartment Configurations:</strong> Buyers can explore 2, 2.5, 3 and 4 BHK homes, offering choices for individuals, couples and larger families.</li>
+      <li><strong>Four High-Rise Towers:</strong> The development features four towers with a 2B+G+24 structure, creating a vertical residential community within the township.</li>
+      <li><strong>Multiple Apartment Configurations:</strong> Buyers can explore Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK homes, offering choices for different household requirements.</li>
       <li><strong>Bay Window Features:</strong> Homes are planned with bay windows, an architectural feature that can enhance natural light, provide additional visual openness and create a distinctive interior setting.</li>
-      <li><strong>Two Balconies in Every Home:</strong> Each apartment is planned with two balconies, providing additional outdoor space for relaxation and everyday use.</li>
+      <li><strong>Two Balconies in 3.5 and 4 BHK Homes:</strong> The supplied project details specify two balconies for 3.5 and 4 BHK apartments. Confirm balcony layouts in the current floor plans.</li>
       <li><strong>Lifestyle and Recreational Amenities:</strong> Proposed amenities include a grand clubhouse, children's parks, gymnasium, indoor and outdoor sports facilities, and dedicated parking areas.</li>
       <li><strong>Access to Major Employment Hubs:</strong> The location provides connectivity to Manyata Tech Park and other important commercial destinations across North Bangalore.</li>
       <li><strong>Educational Institutions Nearby:</strong> Chaman Bhartiya School and REVA University are among the educational destinations accessible from the township.</li>
@@ -113,9 +116,9 @@ export default function OverviewSection() {
 
     <ul className="list-disc space-y-2 pl-6">
       <li><strong>November 2026:</strong> Nikoo Homes 10 is presented as a new-launch residential development within Bhartiya City township, Thanisandra.</li>
-      <li><strong>Project Configuration:</strong> The development is planned across approximately 8 acres, comprising four towers with a total of 580 apartments.</li>
-      <li><strong>Apartment Options:</strong> 2, 2.5, 3 and 4 BHK configurations are planned.</li>
-      <li><strong>Pricing Update:</strong> The starting price is ₹1.45 crore onwards for 2 BHK apartments.</li>
+      <li><strong>Project Configuration:</strong> The development is planned across 6.8 acres, comprising four towers with a total of 580 apartments.</li>
+      <li><strong>Apartment Options:</strong> Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations are listed.</li>
+      <li><strong>Pricing Update:</strong> The supplied starting price is ₹1.45 crore onwards for Studio apartments.</li>
       <li><strong>RERA Update:</strong> RERA application status is reported as Applied. The registration number is awaited.</li>
     </ul>
 
@@ -132,7 +135,7 @@ export default function OverviewSection() {
     </p>
 
     <p className="text-base leading-relaxed">
-      The project also incorporates practical residential design elements, including bay windows and two balconies in every home. Its mix of 2, 2.5, 3 and 4 BHK apartments provides different living arrangements, while the four-tower configuration and G+35 structure define its high-rise residential character.
+      The project also incorporates practical residential design elements, including bay windows. The supplied details specify two balconies in 3.5 and 4 BHK homes. Its mix of Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartments provides different living arrangements, while the four-tower configuration and 2B+G+24 structure define its high-rise residential character.
     </p>
   </section>
 

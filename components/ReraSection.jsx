@@ -76,7 +76,7 @@ export default function RERASection() {
           <tr><td className="border border-gray-300 px-4 py-3">Project Land Area</td><td className="border border-gray-300 px-4 py-3">Approximately 8 Acres</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Total Apartments</td><td className="border border-gray-300 px-4 py-3">580 Units</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Towers</td><td className="border border-gray-300 px-4 py-3">4 Towers</td></tr>
-          <tr><td className="border border-gray-300 px-4 py-3">Structure</td><td className="border border-gray-300 px-4 py-3">Ground + 35 Floors</td></tr>
+          <tr><td className="border border-gray-300 px-4 py-3">Structure</td><td className="border border-gray-300 px-4 py-3">2B + G + 24</td></tr>
         </tbody>
       </table>
     </div>
@@ -186,7 +186,7 @@ export default function RERASection() {
     <h3 className="text-xl font-bold">Land and Ownership Facts</h3>
 
     <p className="text-base leading-relaxed">
-      Nikoo Homes 10 is planned as a residential development within the Bhartiya City township at Thanisandra, North Bangalore. The project information currently available describes an approximately 8-acre development with 580 apartments across four towers.
+      Nikoo Homes 10 is planned as a residential development within the Bhartiya City township at Thanisandra, North Bangalore. The project information currently available describes a 6.8-acre development with 580 apartments across four towers.
     </p>
 
     <div className="overflow-x-auto">
@@ -201,11 +201,11 @@ export default function RERASection() {
           <tr><td className="border border-gray-300 px-4 py-3">Project</td><td className="border border-gray-300 px-4 py-3">Nikoo Homes 10</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Developer</td><td className="border border-gray-300 px-4 py-3">Bhartiya City</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Location</td><td className="border border-gray-300 px-4 py-3">Thanisandra, North Bangalore</td></tr>
-          <tr><td className="border border-gray-300 px-4 py-3">Project Land Area</td><td className="border border-gray-300 px-4 py-3">Approximately 8 Acres</td></tr>
+          <tr><td className="border border-gray-300 px-4 py-3">Project Land Area</td><td className="border border-gray-300 px-4 py-3">6.8 Acres</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Total Units</td><td className="border border-gray-300 px-4 py-3">580 Apartments</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Total Towers</td><td className="border border-gray-300 px-4 py-3">4 Towers</td></tr>
-          <tr><td className="border border-gray-300 px-4 py-3">Tower Structure</td><td className="border border-gray-300 px-4 py-3">G + 35 Floors</td></tr>
-          <tr><td className="border border-gray-300 px-4 py-3">Apartment Configurations</td><td className="border border-gray-300 px-4 py-3">2, 2.5, 3 &amp; 4 BHK</td></tr>
+          <tr><td className="border border-gray-300 px-4 py-3">Tower Structure</td><td className="border border-gray-300 px-4 py-3">2B + G + 24</td></tr>
+          <tr><td className="border border-gray-300 px-4 py-3">Apartment Configurations</td><td className="border border-gray-300 px-4 py-3">Studio, 1, 2, 3, 3.5, 4 &amp; 4.5 BHK</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Land Title</td><td className="border border-gray-300 px-4 py-3">Subject to verification</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Ownership Type</td><td className="border border-gray-300 px-4 py-3">Subject to verification</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Survey Numbers</td><td className="border border-gray-300 px-4 py-3">Not provided</td></tr>

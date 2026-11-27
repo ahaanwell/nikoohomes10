@@ -22,13 +22,13 @@ const highlights = [
   },
   {
     icon: <FaRupeeSign className="text-3xl text-primary" />,
-    label: "Starting Price",
+    label: "Studio Starting Price",
     value: "₹ 1.45 Cr* Onwards",
   },
   {
     icon: <MdApartment className="text-3xl text-primary" />,
     label: "Unit Type",
-    value: "2, 2.5, 3 & 4 BHK",
+    value: "Studio, 1, 2, 3, 3.5, 4 & 4.5 BHK",
   },
   {
     icon: <FaVectorSquare className="text-3xl text-primary" />,
@@ -43,7 +43,7 @@ const highlights = [
   {
     icon: <FaLayerGroup className="text-3xl text-primary" />,
     label: "Land Area",
-    value: "8 Acres",
+    value: "6.8 Acres",
   },
   {
     icon: <FaCity className="text-3xl text-primary" />,
@@ -53,7 +53,7 @@ const highlights = [
   {
     icon: <FaBuilding className="text-3xl text-primary" />,
     label: "Floor Structure",
-    value: "G + 35 Floors",
+    value: "2B + G + 24",
   },
   {
     icon: <FaBuilding className="text-3xl text-primary" />,

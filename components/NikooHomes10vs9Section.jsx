@@ -3,8 +3,8 @@ const PROJECTS = [
     name: "Nikoo Homes 10",
     location: "Bhartiya City, Thanisandra",
     status: "Verify current status",
-    configurations: "2, 2.5, 3 and 4 BHK",
-    price: "₹1.45 Cr onwards for 2 BHK (indicative)",
+    configurations: "Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK",
+    price: "₹1.45 Cr onwards for Studio (indicative)",
     sizes: "Confirm current area statement",
     possession: "Confirm from current documents",
     rera: "Confirm current registration status",
@@ -131,8 +131,8 @@ export default function NikooHomes10vs9Section() {
           <section className="space-y-4">
             <h3 className="text-xl font-bold">Comparing location and home type</h3>
             <p className="text-base leading-relaxed">
-              Nikoo Homes 10 is presented here with 2, 2.5, 3 and 4 BHK
-              configurations in Thanisandra. The supplied information for
+              Nikoo Homes 10 is presented here with Studio, 1, 2, 3, 3.5, 4
+              and 4.5 BHK configurations in Thanisandra. The supplied information for
               Nikoo Homes 9 lists 2, 3 and 4 BHK homes in Bagalur; Nikoo Homes 8
               lists 2, 2.5, 3 and 4 BHK homes in Bellahalli; and Nikoo Homes 7
               lists 2, 3 and 4 BHK homes in Sadahalli / Devanahalli. These

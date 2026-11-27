@@ -193,7 +193,7 @@ export default function ThanisandraSection() {
     <h4 className="text-xl font-bold">1. Nikoo Homes – Bhartiya City</h4>
 
     <p className="text-base leading-relaxed">
-      Nikoo Homes is a residential development series within Bhartiya City township. The larger township combines apartment communities with commercial, educational, retail and hospitality establishments. Nikoo Homes 10 is a new residential addition to this township, planned with four towers and 580 apartments across approximately 8 acres.
+      Nikoo Homes is a residential development series within Bhartiya City township. The larger township combines apartment communities with commercial, educational, retail and hospitality establishments. Nikoo Homes 10 is a new residential addition to this township, planned with four towers and 580 apartments across 6.8 acres.
     </p>
 
     <h4 className="text-xl font-bold">2. Sobha City</h4>
@@ -265,7 +265,7 @@ export default function ThanisandraSection() {
     </p>
 
     <p className="text-base leading-relaxed">
-      For those exploring homes within an integrated township, <strong>Nikoo Homes 10 at Bhartiya City</strong> offers an opportunity to consider a new residential development within an established mixed-use address. Its proposed 2, 2.5, 3 and 4 BHK configurations provide options for buyers with different household requirements.
+      For those exploring homes within an integrated township, <strong>Nikoo Homes 10 at Bhartiya City</strong> offers an opportunity to consider a new residential development within an established mixed-use address. Its proposed Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations provide options for buyers with different household requirements.
     </p>
   </section>
 </div>

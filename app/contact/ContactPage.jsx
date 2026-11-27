@@ -16,7 +16,7 @@ function ContactPage() {
           <p className="max-w-3xl mx-auto mt-5 text-center leading-relaxed text-gray-700">
             Planning a home search in North Bangalore? Contact us for current
             information about <a href="https://www.nikoohome10.in/"><strong>Nikoo Homes 10 at Bhartiya City,
-            Thanisandra</strong></a>. Ask about 2, 2.5, 3 and 4 BHK configurations,
+            Thanisandra</strong></a>. Ask about Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations,
             indicative prices, floor plans, brochures or arranging a site
             visit. Project information can change, so request the latest
             documents before making a decision.

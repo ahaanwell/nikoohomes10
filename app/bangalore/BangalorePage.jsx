@@ -88,12 +88,12 @@ const NIKOO_PROJECTS = [
       ["Location", "Bhartiya City, Thanisandra, North Bangalore"],
       ["Builder", "Bhartiya City"],
       ["Project type and status", "Apartments | New launch (verify current status)"],
-      ["Starting price", "₹1.45 Cr onwards for 2 BHK"],
-      ["Land area and towers", "Approximately 8 acres | 4 towers"],
-      ["Apartment types", "2, 2.5, 3 and 4 BHK"],
+      ["Starting price", "₹1.45 Cr onwards for Studio"],
+      ["Land area and towers", "6.8 acres | 4 towers"],
+      ["Apartment types", "Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK"],
       ["Unit sizes", "Request current area statement"],
       ["Total homes", "580 apartments"],
-      ["Tower structure", "G+35 (as currently described)"],
+      ["Tower structure", "2B + G + 24"],
       ["RERA", "Application status and registration to be verified"],
       ["Possession timeline", "Confirm from current official documents"],
     ],
@@ -239,10 +239,10 @@ function BangalorePage() {
           <p>
             This website focuses on Nikoo Homes 10, which is described as a
             proposed residential development within Bhartiya City township in
-            Thanisandra. Current project information lists 2, 2.5, 3 and 4 BHK
-            homes, an approximately 8-acre site, four towers and 580
-            apartments. The indicative starting price provided for a 2 BHK is
-            ₹1.45 crore onwards. Treat these as preliminary details and check
+            Thanisandra. Current project information lists Studio, 1, 2, 3,
+            3.5, 4 and 4.5 BHK homes, a 6.8-acre site, four towers and 580
+            apartments. The supplied starting price for a Studio is ₹1.45
+            crore onwards. Treat these as preliminary details and check
             the current price sheet, area statement and approvals.
           </p>
           <p>

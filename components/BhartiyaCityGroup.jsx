@@ -84,7 +84,7 @@ export default function BhartiyaCityGroupSection() {
     <h3 className="text-xl font-bold">Bhartiya Group and Nikoo Homes 10</h3>
 
     <p className="text-base leading-relaxed">
-      Nikoo Homes 10 is another residential development associated with Bhartiya Group's Nikoo Homes portfolio within Bhartiya City, Thanisandra. The project offers 2, 2.5, 3 and 4 BHK apartment configurations, with planned lifestyle facilities and access to the wider township environment.
+      Nikoo Homes 10 is another residential development associated with Bhartiya Group's Nikoo Homes portfolio within Bhartiya City, Thanisandra. The project lists Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartment configurations, with planned lifestyle facilities and access to the wider township environment.
     </p>
 
     <p className="text-base leading-relaxed">

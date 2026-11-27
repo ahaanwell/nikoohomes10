@@ -44,7 +44,7 @@ export default function HeroSection() {
           <div className="flex gap-3 lg:gap-4 mb-6 justify-center lg:justify-start">
             <div className="border lg:bg-white/10 lg:border-white/20 backdrop-blur-sm rounded-xl py-3 px-5 text-center">
               <p className="text-sm lg:text-white/70">Land Area</p>
-              <p className="text-xl lg:text-xl font-extrabold">8 Acres</p>
+              <p className="text-xl lg:text-xl font-extrabold">6.8 Acres</p>
             </div>
             <div className="border lg:bg-white/10 lg:border-white/20 backdrop-blur-sm rounded-xl py-3 px-5 text-center">
               <p className="text-sm lg:text-white/70">Total Units</p>
@@ -53,12 +53,12 @@ export default function HeroSection() {
           </div>
 
           <p className="w-full text-white rounded-full py-3 lg:py-0 bg-primary lg:bg-transparent! text-md lg:text-xl font-bold mt-3 mb-7">
-  2, 2.5, 3 & 4 BHK Apartment
+  Studio, 1, 2, 3, 3.5, 4 & 4.5 BHK Apartments
 </p>
 
           {/* Price */}
           <p className="text-2xl lg:text-3xl font-extrabold mb-3 lg:bg-black/20 lg:px-4 lg:py-2 lg:inline-block rounded-md">
-            ₹ 1.45 Cr. Onwards
+            Studio ₹ 1.45 Cr. Onwards
           </p>
 
           {/* CTA Components */}

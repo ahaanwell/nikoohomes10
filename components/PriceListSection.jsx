@@ -3,10 +3,13 @@ import { IntLink } from "./SeoLinks";
 import DownloadCostSheetActions from "./DownloadCostSheetActions";
 
 const priceData = [
-  { type: "2 BHK",        size: "On Request",    price: "₹1.45 Cr* onwards" },
-  { type: "2.5 BHK",      size: "On Request",    price: "On Request" },
+  { type: "Studio",       size: "On Request",    price: "₹1.45 Cr* onwards" },
+  { type: "1 BHK",        size: "On Request",    price: "On Request" },
+  { type: "2 BHK",        size: "On Request",    price: "On Request" },
   { type: "3 BHK",        size: "On Request",    price: "On Request" },
+  { type: "3.5 BHK",      size: "On Request",    price: "On Request" },
   { type: "4 BHK",        size: "On Request",    price: "On Request" },
+  { type: "4.5 BHK",      size: "On Request",    price: "On Request" },
 ];
 
 export default function PriceListSection() {
@@ -31,11 +34,11 @@ export default function PriceListSection() {
 <div className="space-y-6 text-gray-800 mb-6">
   <section className="space-y-4">
     <p className="text-base leading-relaxed">
-      The <IntLink href="/price" className="font-semibold"><strong>Nikoo Homes 10 price</strong></IntLink> starts at ₹1.45 crore onwards for 2 BHK apartments. Located within Bhartiya City township in Thanisandra, North Bangalore, this development offers 2, 2.5, 3 and 4 BHK configurations. The final apartment cost depends on the selected configuration, unit size, floor level, tower and applicable charges.
+      The <IntLink href="/price" className="font-semibold"><strong>Nikoo Homes 10 price</strong></IntLink> is listed from ₹1.45 crore onwards for Studio apartments. Located within Bhartiya City township in Thanisandra, North Bangalore, this development offers Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations. The final apartment cost depends on the selected configuration, unit size, floor level, tower and applicable charges.
     </p>
 
     <p className="text-base leading-relaxed">
-      The current starting price is available for 2 BHK apartments, while the prices of 2.5, 3 and 4 BHK homes are available on request. Buyers can enquire about the latest launch offers, apartment availability and detailed cost breakdown before making a purchase decision.
+      The starting price shown is for Studio apartments. Prices for 1, 2, 3, 3.5, 4 and 4.5 BHK homes are available on request. Buyers can enquire about the latest launch offers, apartment availability and detailed cost breakdown before making a purchase decision.
     </p>
   </section>
 </div>
@@ -86,7 +89,7 @@ export default function PriceListSection() {
     <h3 className="text-xl font-bold">Complete Costing Details</h3>
 
     <p className="text-base leading-relaxed">
-      The starting price represents the indicative base price for the available 2 BHK configuration. The final apartment value may vary depending on the selected unit, floor preference, apartment orientation and applicable additional charges.
+      The listed starting price is an indicative reference for a Studio apartment, not a confirmed final purchase amount. The total price for a selected unit may depend on its area, floor, tower, orientation, current availability and applicable additional charges.
     </p>
 
     <p className="text-base leading-relaxed">

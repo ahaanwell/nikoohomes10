@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import FloorPlanPage from "./FloorPlanPage";
 
 const PATH = "/floor-plan";
-const TITLE = "Nikoo Homes 10 Floor Plans | 2, 2.5, 3 & 4 BHK, Thanisandra";
+const TITLE = "Nikoo Homes 10 Floor Plan – Studio to 4.5 BHK Apartments";
 const DESCRIPTION =
-  "Explore the proposed 2, 2.5, 3 and 4 BHK configurations at Nikoo Homes 10 in Thanisandra. Apartment sizes and detailed floor plans are available on request; verify approved drawings with the developer.";
+  "Explore the Nikoo Homes 10 floor plan with Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartment configurations in Thanisandra, North Bangalore. Request layouts and prices.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -13,42 +13,48 @@ export const metadata = buildMetadata({
   path: PATH,
   keywords: [
     "Nikoo Homes 10 floor plans",
-    "Nikoo Homes 10 floor plan and apartment sizes",
+    "Nikoo Homes 10 floor plan Studio to 4.5 BHK",
+    "Nikoo Homes 10 apartment floor plans and sizes",
+    "Nikoo Homes 10 floor plan and price",
+    "Nikoo Homes 10 Studio apartment floor plan",
+    "Nikoo Homes 10 1 BHK floor plan",
     "Nikoo Homes 10 2 BHK floor plan",
-    "Nikoo Homes 10 2.5 BHK floor plan",
     "Nikoo Homes 10 3 BHK floor plan",
+    "Nikoo Homes 10 3.5 BHK floor plan",
     "Nikoo Homes 10 4 BHK floor plan",
-    "Nikoo Homes 10 apartment sizes",
-    "Nikoo Homes 10 apartment layout Thanisandra",
-    "Nikoo Homes 10 tower-wise floor plan",
+    "Nikoo Homes 10 4.5 BHK floor plan",
+    "Nikoo Homes 10 6.8 acre apartment plan",
+    "Nikoo Homes 10 2B G 24 tower layout",
+    "Nikoo Homes 10 floor plan Thanisandra North Bangalore",
+    "Bhartiya City apartment floor plans",
   ],
-  images: [{ ...IMAGES.banner, alt: "Nikoo Homes 10 proposed apartment floor plans, Thanisandra, Bangalore" }],
+  images: [{ ...IMAGES.banner, alt: "Nikoo Homes 10 Studio to 4.5 BHK floor plan information in Thanisandra, North Bangalore" }],
 });
 
 const FAQS = [
   [
-    "What apartment configurations are available?",
-    "The supplied apartment information includes 2, 2.5, 3 and 4 BHK configurations.",
+    "Where is Nikoo Homes 10 located?",
+    "Nikoo Homes 10 is planned within Bhartiya City Township in Thanisandra, North Bangalore.",
   ],
   [
-    "What are the apartment sizes?",
-    "Detailed apartment sizes have not been provided. Request the latest unit-wise area statement and approved floor plans.",
+    "Which apartment configurations are listed at Nikoo Homes 10?",
+    "The listed configurations are Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartments.",
   ],
   [
-    "How many residential towers are planned?",
-    "Available project information describes four towers. Verify final tower and floor details against approved plans.",
+    "Are the Nikoo Homes 10 apartment sizes and floor plans available?",
+    "Detailed sizes and floor plan drawings are available on request. Request the latest unit-wise area statement and approved drawings.",
   ],
   [
-    "How many apartments are planned?",
-    "Available project information describes 580 apartments across the development.",
+    "What is the starting price for a Nikoo Homes 10 apartment?",
+    "The supplied starting price is ₹1.45 Cr* onwards for a Studio apartment. Prices for the other listed configurations are available on request.",
   ],
   [
-    "What is the tower structure?",
-    "The stated structure is ground floor plus 35 upper floors (G+35), subject to verification against sanctioned plans.",
+    "What is the stated tower structure?",
+    "The project is described as four residential towers with two basements, a ground floor and 24 upper floors (2B+G+24). Verify the latest sanctioned plans.",
   ],
   [
-    "Where can buyers obtain detailed floor plans?",
-    "Buyers should request official apartment drawings, carpet area statements, tower schedules, and configuration-wise availability from the developer.",
+    "How can buyers get the latest Nikoo Homes 10 floor plans?",
+    "Request the latest developer-issued floor plans and area statements. Check that the drawings correspond to the intended configuration, tower and unit.",
   ],
 ];
 
