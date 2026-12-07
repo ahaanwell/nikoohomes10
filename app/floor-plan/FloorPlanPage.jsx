@@ -19,7 +19,7 @@ function FloorPlanPage() {
 <div className="space-y-6 text-gray-800 mt-6">
   <section className="space-y-4">
     <p className="text-base leading-relaxed">
-      The <strong>Nikoo Homes 10 floor plan</strong> offers a range of residential configurations designed to accommodate different household sizes and lifestyle preferences. Located within <b>Bhartiya City township in Thanisandra, North Bangalore</b>, the development features <b>Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartments</b>.
+      The <strong>Nikoo Homes 10 floor plan</strong> offers a range of residential configurations designed to accommodate different household sizes and lifestyle preferences. Located within <b>Bhartiya City township in Thanisandra, North Bangalore</b>, the development features <b>Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK apartments</b>. Compare these layouts with the <IntLink href="/master-plan"><strong>Nikoo Homes 10 master plan</strong></IntLink>, <IntLink href="/price"><strong>project price details</strong></IntLink> and <IntLink href="/download-brochure"><strong>download brochure</strong></IntLink>.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -35,7 +35,7 @@ function FloorPlanPage() {
     <h2 className="text-2xl font-bold">Nikoo Homes 10 Apartment Configurations</h2>
 
     <p className="text-base leading-relaxed">
-      <a href="https://www.nikoohome10.in/"><strong>Nikoo Homes 10</strong></a> offers seven residential configuration options. Each category is intended to address different space requirements, whether buyers are looking for a compact home or a larger apartment for family living.
+      <IntLink href="/"><strong>Nikoo Homes 10</strong></IntLink> offers seven residential configuration options. Each category is intended to address different space requirements, whether buyers are looking for a compact home or a larger apartment for family living.
     </p>
 
     <div className="overflow-x-auto">

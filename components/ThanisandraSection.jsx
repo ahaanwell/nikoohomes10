@@ -1,4 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
+import { IntLink } from "./SeoLinks";
 
 export default function ThanisandraSection() {
   return (
@@ -28,7 +29,7 @@ export default function ThanisandraSection() {
   <section className="space-y-4">
     
     <p className="text-base leading-relaxed">
-      <a href="https://en.wikipedia.org/wiki/Thanisandra" target="_blank" rel="nofollow noopener noreferrer"><strong>Thanisandra</strong></a> is an evolving residential and commercial neighbourhood in North Bangalore that has gained attention from homebuyers, working professionals and real estate investors. Its development has been supported by the expansion of nearby employment centres, improved residential infrastructure and the growth of large apartment communities along Thanisandra Main Road.
+      <IntLink href="/thanisandra" className="font-semibold"> <strong>Thanisandra</strong></IntLink> is an evolving residential and commercial neighbourhood in North Bangalore that has gained attention from homebuyers, working professionals and real estate investors. Its development has been supported by the expansion of nearby employment centres, improved residential infrastructure and the growth of large apartment communities along Thanisandra Main Road.
     </p>
 
     <p className="text-base leading-relaxed">

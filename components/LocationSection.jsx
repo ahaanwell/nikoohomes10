@@ -288,7 +288,7 @@ export default function LocationSection() {
     <h3 className="text-xl font-bold">Nikoo Homes 10 Location – A Connected Address in North Bangalore</h3>
 
     <p className="text-base leading-relaxed">
-      Nikoo Homes 10 brings together the convenience of township living and the connectivity advantages of Thanisandra. Its location within Bhartiya City provides access to retail and lifestyle facilities, while nearby employment hubs, educational institutions and healthcare centres support everyday residential requirements.
+      Nikoo Homes 10 brings together the convenience of township living and the <IntLink href="/connectivity" className="font-semibold">connectivity</IntLink> advantages of Thanisandra. Its location within Bhartiya City provides access to retail and lifestyle facilities, while nearby employment hubs, educational institutions and healthcare centres support everyday residential requirements.
     </p>
 
     <p className="text-base leading-relaxed">

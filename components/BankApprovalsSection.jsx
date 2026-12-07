@@ -1,5 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 
+import { IntLink } from "./SeoLinks";
+
 export default function BankApprovalsSection() {
   return (
     <section
@@ -27,7 +29,7 @@ export default function BankApprovalsSection() {
             />
   <section className="space-y-4">
     <p className="text-base leading-relaxed">
-      Home loan availability for <strong>Nikoo Homes 10, Thanisandra</strong> depends on the project's approval status, the lender's internal assessment and the buyer's financial eligibility. Banks and housing finance companies generally conduct independent legal and technical evaluations before considering a residential project for home loan financing.
+      <IntLink href="/home-loan-down-payment-and-emi-calculation" className="font-semibold">Home loan</IntLink> availability for <strong>Nikoo Homes 10, Thanisandra</strong> depends on the project's approval status, the lender's internal assessment and the buyer's financial eligibility. Banks and housing finance companies generally conduct independent legal and technical evaluations before considering a residential project for home loan financing.
     </p>
 
     <p className="text-base leading-relaxed">

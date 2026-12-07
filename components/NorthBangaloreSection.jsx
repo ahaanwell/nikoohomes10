@@ -1,5 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
-import { ExtLink } from "./SeoLinks";
+import { ExtLink, IntLink } from "./SeoLinks";
 
 export default function NorthBangaloreSection() {
   return (
@@ -122,7 +122,7 @@ export default function NorthBangaloreSection() {
       <li><strong>Employment-Driven Demand –</strong> Manyata Tech Park and other commercial hubs attract working professionals seeking homes nearby.</li>
       <li><strong>Popular Configurations –</strong> 2 and 3 BHK apartments appeal to professionals, couples and families looking for practical living spaces.</li>
       <li><strong>Residential Communities –</strong> Gated apartment developments and integrated townships provide options for tenants seeking shared amenities and managed facilities.</li>
-      <li><strong>Location Matters –</strong> Rental demand and achievable rent depend on proximity to workplaces, public transport, schools, retail facilities and the condition of the property.</li>
+      <li><strong>Location Matters –</strong> Rental demand and achievable <IntLink href="/rent" className="font-semibold">rent</IntLink> depend on proximity to workplaces, public transport, schools, retail facilities and the condition of the property.</li>
     </ul>
   </section>
 

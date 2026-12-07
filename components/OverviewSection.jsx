@@ -22,7 +22,7 @@ export default function OverviewSection() {
 <div className="space-y-6 text-gray-800">
   <section className="space-y-4">
 
-    <p className="text-base leading-relaxed">
+    <p className="text-base leading-relaxed text-center">
       <strong>Premium Residential Apartments in Bhartiya City Township, Thanisandra, North Bangalore</strong>
     </p>
 
@@ -33,7 +33,7 @@ export default function OverviewSection() {
     </p>
 
     <p className="text-base leading-relaxed">
-      The <IntLink href="/location" className="font-semibold"><strong>Nikoo Homes 10 location</strong></IntLink> is in Thanisandra, within a residential and commercial neighbourhood of North Bangalore. Nearby destinations named in the supplied project information include Manyata Tech Park, Bhartiya Mall of Bengaluru, Chaman Bhartiya School and REVA University. Verify exact distances, roads and travel times independently.
+      The <IntLink href="/location" className="font-semibold"><strong>Nikoo Homes 10 location</strong></IntLink> is in Thanisandra, within a residential and commercial neighbourhood of North Bangalore. Nearby destinations named in the supplied project information include Manyata Tech Park, Bhartiya Mall of Bengaluru, Chaman Bhartiya School and REVA University. Buyers can also review the <strong>Nikoo Homes 10 floor plans</strong>, <strong>project price</strong> and <IntLink href="/download-brochure" className="font-semibold"><strong>Nikoo Homes 10 brochure</strong></IntLink> before making a decision. Verify exact distances, roads and travel times independently.
     </p>
   </section>
 
@@ -53,7 +53,9 @@ export default function OverviewSection() {
       <li><strong>Apartment Sizes:</strong> On request</li>
       <li><strong>Starting Price:</strong> ₹1.45 crore onwards for Studio</li>
       <li><strong>RERA Status:</strong> Applied</li>
-      <li><strong>Possession Date:</strong> Details awaited</li>
+      <li><strong>Launch Date:</strong> Jan 2027</li>
+      <li><strong>Completion Date:</strong> Dec 3032</li>
+      <li><strong>Possession Date:</strong> 3032</li>
       <li><strong>Developer:</strong> Bhartiya City</li>
     </ul>
   </section>
@@ -99,23 +101,23 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">Key Dates</h3>
 
     <p className="text-base leading-relaxed">
-      Nikoo Homes 10 is currently presented as a new-launch residential development. The confirmed construction schedule and possession details have not yet been provided.
+      Nikoo Homes 10 is currently presented as a new-launch residential development. The confirmed construction schedule and possession details.
     </p>
 
     <ul className="list-disc space-y-2 pl-6">
       <li><strong>Project Status:</strong> New Launch</li>
-      <li><strong>Launch Date:</strong> Details awaited</li>
+      <li><strong>Launch Date:</strong> Jan 2027</li>
       <li><strong>Construction Commencement:</strong> Details awaited</li>
-      <li><strong>Completion Date:</strong> Details awaited</li>
-      <li><strong>Possession Date:</strong> On request</li>
+      <li><strong>Completion Date:</strong> Dec 3032</li>
+      <li><strong>Possession Date:</strong> 3032</li>
     </ul>
   </section>
 
   <section className="space-y-4">
-    <h3 className="text-xl font-bold">Latest Updates – November 2026</h3>
+    <h3 className="text-xl font-bold">Latest Updates – December 2026</h3>
 
     <ul className="list-disc space-y-2 pl-6">
-      <li><strong>November 2026:</strong> Nikoo Homes 10 is presented as a new-launch residential development within Bhartiya City township, Thanisandra.</li>
+      <li><strong>December 2026:</strong> Nikoo Homes 10 is presented as a new-launch residential development within Bhartiya City township, Thanisandra.</li>
       <li><strong>Project Configuration:</strong> The development is planned across 6.8 acres, comprising four towers with a total of 580 apartments.</li>
       <li><strong>Apartment Options:</strong> Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations are listed.</li>
       <li><strong>Pricing Update:</strong> The supplied starting price is ₹1.45 crore onwards for Studio apartments.</li>
@@ -123,7 +125,7 @@ export default function OverviewSection() {
     </ul>
 
     <p className="text-base leading-relaxed">
-      <em>Last updated: 26 November 2026</em>
+      <em>Last updated: 26 December 2026</em>
     </p>
   </section>
 
@@ -143,7 +145,7 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">RERA</h3>
 
     <p className="text-base leading-relaxed">
-      <strong>Nikoo Homes 10 RERA</strong> status is reported as applied; a registration number has not been provided. Verify the registration directly with the{" "}
+      <IntLink href="/rera" className="font-semibold"><strong>Nikoo Homes 10 RERA status</strong></IntLink> is reported as applied; a registration number has not been provided. Verify the registration directly with the{" "}
       <ExtLink href="https://rera.karnataka.gov.in/" className="font-semibold"><strong>Karnataka Real Estate Regulatory Authority (Karnataka RERA)</strong></ExtLink>{" "}
       before making a booking or entering into a sale agreement.
     </p>
@@ -157,7 +159,7 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">Reviews</h3>
 
     <p className="text-base leading-relaxed">
-      <strong>Nikoo Homes 10 Reviews</strong> will help prospective homebuyers understand the project's residential planning, apartment configurations, location advantages and overall development potential. As this is a new-launch project, buyers should distinguish between opinions about the proposed development and actual resident experiences.
+      <IntLink href="/reviews" className="font-semibold"><strong>Nikoo Homes 10 Reviews</strong></IntLink> will help prospective homebuyers understand the project's residential planning, apartment configurations, location advantages and overall development potential. As this is a new-launch project, buyers should distinguish between opinions about the proposed development and actual resident experiences.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -169,7 +171,7 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">Brochure</h3>
 
     <p className="text-base leading-relaxed">
-      The <strong>Nikoo Homes 10 Brochure</strong> is a useful reference for buyers looking to understand the proposed residential development in greater detail. It should provide project-related information such as apartment configurations, architectural planning, amenities, tower layouts and other specifications, subject to the details released by the developer.
+      The <IntLink href="/download-brochure" className="font-semibold"><strong>Nikoo Homes 10 Brochure</strong></IntLink> is a useful reference for buyers looking to understand the proposed residential development in greater detail. It should provide project-related information such as apartment configurations, architectural planning, amenities, tower layouts and other specifications, subject to the details released by the developer.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -181,7 +183,7 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">EOI (Expression of Interest)</h3>
 
     <p className="text-base leading-relaxed">
-      The Nikoo Homes 10 Expression of Interest (EOI) details, including registration amounts, payment procedures and refund conditions, have not yet been confirmed.
+      The <IntLink href="/eoi" className="font-semibold">Nikoo Homes 10 Expression of Interest (EOI)</IntLink> details, including registration amounts, payment procedures and refund conditions, have not yet been confirmed.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -193,7 +195,7 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">Payment Plan</h3>
 
     <p className="text-base leading-relaxed">
-      The <strong>Nikoo Homes 10 Payment Plan</strong> details are currently available on request. The final payment structure should be checked with the developer or authorised sales representatives before proceeding with a booking.
+      The <IntLink href="/payment-plan" className="font-semibold">Nikoo Homes 10 Payment Plan</IntLink> details are currently available on request. The final payment structure should be checked with the developer or authorised sales representatives before proceeding with a booking.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -205,7 +207,7 @@ export default function OverviewSection() {
     <h3 className="text-xl font-bold">About the Builder</h3>
 
     <p className="text-base leading-relaxed">
-      Bhartiya City is the developer behind Nikoo Homes 10 and the larger Bhartiya City township in Thanisandra, Bangalore. The development forms part of the builder's residential presence in North Bangalore, with a focus on creating an integrated township environment that brings housing, retail, commercial and lifestyle destinations together.
+      <IntLink href="/bhartiya-city-developers" className="font-semibold">Bhartiya City</IntLink> is the developer behind Nikoo Homes 10 and the larger Bhartiya City township in Thanisandra, Bangalore. The development forms part of the builder's residential presence in North Bangalore, with a focus on creating an integrated township environment that brings housing, retail, commercial and <IntLink href="/life" className="font-semibold">lifestyle</IntLink> destinations together.
     </p>
 
     <p className="text-base leading-relaxed">

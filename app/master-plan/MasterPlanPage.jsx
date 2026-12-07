@@ -43,14 +43,14 @@ function MasterPlanPage() {
       The <strong>Nikoo Homes 10 master plan</strong> presents the proposed residential development within an approximately <b>6.8-acre</b> land parcel at <b>Bhartiya City Township</b>, <b>Thanisandra, North Bangalore</b>. The project is planned with four high-rise residential towers and approximately 580 apartments, creating a residential layout within the larger township environment.
     </p>
     <p className="text-base leading-relaxed">
-      The master plan is intended to help homebuyers understand the overall site organisation, tower positioning, internal circulation and the relationship between residential spaces and common areas. It also provides a broader view of how the development is planned within its designated land parcel.
+      The master plan is intended to help homebuyers understand the overall site organisation, tower positioning, internal circulation and the relationship between residential spaces and common areas. Buyers can compare the layout with the <IntLink href="/floor-plan"><strong>Nikoo Homes 10 floor plans</strong></IntLink>, <IntLink href="/amenities"><strong>planned amenities</strong></IntLink> and <IntLink href="/download-brochure"><strong>Nikoo Homes 10 brochure</strong></IntLink>.
     </p>
   </section>
 
   <section className="space-y-4">
     <h2 className="text-2xl font-bold">Residential Tower Arrangement and Site Layout</h2>
     <p className="text-base leading-relaxed">
-      <a href="https://www.nikoohome10.in/"><strong>Nikoo Homes 10</strong></a> is planned with four residential towers, each following a stated structure of 2 basements, a ground floor and 24 upper floors (2B + G + 24). The master plan drawing will provide a clearer understanding of the individual tower footprints, their relative positioning and the spaces planned between the buildings.
+      <IntLink href="/"><strong>Nikoo Homes 10</strong></IntLink> is planned with four residential towers, each following a stated structure of 2 basements, a ground floor and 24 upper floors (2B + G + 24). The master plan drawing will provide a clearer understanding of the individual tower footprints, their relative positioning and the spaces planned between the buildings.
     </p>
     <p className="text-base leading-relaxed">
       For buyers comparing apartments, tower placement can be an important consideration. The orientation of a tower, its distance from neighbouring buildings, access routes and surrounding open spaces may influence factors such as natural light, ventilation, privacy and views. These aspects should be assessed using the latest approved site plan rather than assumed from general project information.

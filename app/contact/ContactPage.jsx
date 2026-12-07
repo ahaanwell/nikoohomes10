@@ -15,11 +15,14 @@ function ContactPage() {
           </h1>
           <p className="max-w-3xl mx-auto mt-5 text-center leading-relaxed text-gray-700">
             Planning a home search in North Bangalore? Contact us for current
-            information about <a href="https://www.nikoohome10.in/"><strong>Nikoo Homes 10 at Bhartiya City,
-            Thanisandra</strong></a>. Ask about Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations,
+            information about <IntLink href="/"><strong>Nikoo Homes 10 at Bhartiya City,
+            Thanisandra</strong></IntLink>. Ask about Studio, 1, 2, 3, 3.5, 4 and 4.5 BHK configurations,
             indicative prices, floor plans, brochures or arranging a site
             visit. Project information can change, so request the latest
-            documents before making a decision.
+            documents before making a decision. Review the{" "}
+            <IntLink href="/payment-plan" className="font-semibold"><strong>payment plan</strong></IntLink>,{" "}
+            <IntLink href="/eoi" className="font-semibold"><strong>EOI details</strong></IntLink>{" "}
+            and <IntLink href="/download-brochure" className="font-semibold"><strong>project brochure</strong></IntLink>.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <a href={`tel:${CONTACT_PHONE}`} rel="nofollow" className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 font-semibold text-white">

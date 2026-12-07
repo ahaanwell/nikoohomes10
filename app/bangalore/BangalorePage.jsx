@@ -95,7 +95,9 @@ const NIKOO_PROJECTS = [
       ["Total homes", "580 apartments"],
       ["Tower structure", "2B + G + 24"],
       ["RERA", "Application status and registration to be verified"],
-      ["Possession timeline", "Confirm from current official documents"],
+      ["Launch date", "Jan 2027"],
+      ["Completion date", "Dec 3032"],
+      ["Possession", "3032"],
     ],
   },
 ];
@@ -253,7 +255,9 @@ function BangalorePage() {
             <IntLink href="/master-plan">master plan</IntLink> and{" "}
             <IntLink href="/amenities">amenities list</IntLink>. For a project
             enquiry or site visit, use the{" "}
-            <IntLink href="/contact">contact page</IntLink>.
+            <IntLink href="/contact">contact page</IntLink>. You can also read
+            {" "}<IntLink href="/investment"><strong>Nikoo Homes 10 investment</strong></IntLink>{" "}
+            and <IntLink href="/project-plan"><strong>project plan</strong></IntLink> information.
           </p>
         </section>
 

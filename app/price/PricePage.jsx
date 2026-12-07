@@ -93,7 +93,7 @@ function PricePage() {
                 <li><strong>Price components:</strong> Ask which items are included in the base price and which are charged separately.</li>
                 <li><strong>Statutory amounts:</strong> Request a breakdown of applicable taxes, stamp duty and registration costs rather than assuming they are included.</li>
                 <li><strong>Other charges:</strong> Check whether parking, maintenance deposits, corpus or utility charges apply to the selected unit.</li>
-                <li><strong>Payment terms:</strong> Review the booking amount, instalment milestones, due dates, late-payment terms and refund or cancellation conditions.</li>
+                <li><strong>Payment terms:</strong> Review the <IntLink href="/payment-plan"><strong>payment plan</strong></IntLink>, booking amount, instalment milestones, due dates, late-payment terms and refund or cancellation conditions.</li>
               </ul>
               <p>
                 No charge beyond the published Studio starting price is

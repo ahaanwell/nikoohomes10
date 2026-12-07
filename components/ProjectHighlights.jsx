@@ -12,7 +12,6 @@ import {
   FaCalendarDay,
 } from "react-icons/fa6";
 import { MdApartment } from "react-icons/md";
-import { ExtLink, IntLink } from "./SeoLinks";
 
 const highlights = [
   {
@@ -72,8 +71,18 @@ const highlights = [
   },
   {
     icon: <FaCalendarDay className="text-3xl text-primary" />,
+    label: "Launch Date",
+    value: "Jan 2027",
+  },
+  {
+    icon: <FaCalendarDay className="text-3xl text-primary" />,
+    label: "Completion Date",
+    value: "Dec 3032",
+  },
+  {
+    icon: <FaCalendarDay className="text-3xl text-primary" />,
     label: "Possession",
-    value: "On Request",
+    value: "3032",
   },
 ];
 

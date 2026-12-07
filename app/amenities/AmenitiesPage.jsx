@@ -24,7 +24,9 @@ function AmenitiesPage() {
               club house, dance and music spaces, 24/7 CCTV monitoring, jogging
               track, tennis court, amphitheatre and EV charging points. Confirm
               final specifications, locations and availability in the
-              developer's official documents.
+              developer's official documents. For the full brochure and the
+              surrounding <IntLink href="/thanisandra"><strong>Thanisandra neighbourhood</strong></IntLink>,
+              review the <IntLink href="/download-brochure"><strong>Nikoo Homes 10 brochure</strong></IntLink>.
             </p>
             <p>
               Check the proposed facilities against the{" "}

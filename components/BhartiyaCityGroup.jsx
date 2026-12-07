@@ -1,4 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
+import { ExtLink } from "./SeoLinks";
 
 export default function BhartiyaCityGroupSection() {
   return (
@@ -32,7 +33,7 @@ export default function BhartiyaCityGroupSection() {
     </p>
 
     <p className="text-base leading-relaxed">
-      Through its residential development brand, <a href="https://nikoohomes.com/" target="_blank" rel="nofollow noopener noreferrer"><strong>Nikoo Homes</strong></a>, Bhartiya City Group offers apartment communities within the Bhartiya City township. These developments are designed to provide different home configurations alongside access to shared amenities and neighbourhood facilities.
+      Through its residential development brand, <ExtLink href="https://nikoohomes.com/"><strong>Nikoo Homes</strong></ExtLink>, Bhartiya City Group offers apartment communities within the Bhartiya City township. These developments are designed to provide different home configurations alongside access to shared amenities and neighbourhood facilities.
     </p>
   </section>
 

@@ -1,4 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
+import { IntLink } from "./SeoLinks";
 
 export default function RERASection() {
   return (
@@ -117,7 +118,7 @@ export default function RERASection() {
     <h3 className="text-xl font-bold">Project Status &amp; Important Dates</h3>
 
     <p className="text-base leading-relaxed">
-      As of <strong>November 2026</strong>, Nikoo Homes 10 is described as a <strong>New Launch</strong> project. Its RERA status has been stated as applied. The official registration number, launch date, construction commencement date and possession timeline have not been provided.
+      As of <strong>November 2026</strong>, Nikoo Homes 10 is described as a <strong>New Launch</strong> project. Its RERA status has been stated as applied. Review the <IntLink href="/rera" className="font-semibold"><strong>Nikoo Homes 10 RERA details</strong></IntLink>, <IntLink href="/completion-date" className="font-semibold"><strong>completion date</strong></IntLink> and <IntLink href="/project-updates" className="font-semibold"><strong>latest project updates</strong></IntLink> for the current timeline.
     </p>
 
     <div className="overflow-x-auto">
@@ -132,11 +133,11 @@ export default function RERASection() {
           <tr><td className="border border-gray-300 px-4 py-3">Project Status</td><td className="border border-gray-300 px-4 py-3">New Launch</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">RERA Status</td><td className="border border-gray-300 px-4 py-3">Applied</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">RERA Registration Number</td><td className="border border-gray-300 px-4 py-3">Awaited / Not provided</td></tr>
-          <tr><td className="border border-gray-300 px-4 py-3">Official Launch Date</td><td className="border border-gray-300 px-4 py-3">Not provided</td></tr>
+          <tr><td className="border border-gray-300 px-4 py-3">Official Launch Date</td><td className="border border-gray-300 px-4 py-3">Jan 2027</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Construction Commencement</td><td className="border border-gray-300 px-4 py-3">Subject to approval and verification</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Construction Period</td><td className="border border-gray-300 px-4 py-3">Not provided</td></tr>
-          <tr><td className="border border-gray-300 px-4 py-3">Expected Completion Date</td><td className="border border-gray-300 px-4 py-3">On Request</td></tr>
-          <tr><td className="border border-gray-300 px-4 py-3">Expected Possession Date</td><td className="border border-gray-300 px-4 py-3">On Request</td></tr>
+          <tr><td className="border border-gray-300 px-4 py-3">Expected Completion Date</td><td className="border border-gray-300 px-4 py-3">Dec 3032</td></tr>
+          <tr><td className="border border-gray-300 px-4 py-3">Expected Possession Date</td><td className="border border-gray-300 px-4 py-3">3032</td></tr>
           <tr><td className="border border-gray-300 px-4 py-3">Occupancy Certificate</td><td className="border border-gray-300 px-4 py-3">To be obtained upon completion, as applicable</td></tr>
         </tbody>
       </table>

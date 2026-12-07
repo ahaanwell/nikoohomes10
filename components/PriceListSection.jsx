@@ -38,7 +38,7 @@ export default function PriceListSection() {
     </p>
 
     <p className="text-base leading-relaxed">
-      The starting price shown is for Studio apartments. Prices for 1, 2, 3, 3.5, 4 and 4.5 BHK homes are available on request. Buyers can enquire about the latest launch offers, apartment availability and detailed cost breakdown before making a purchase decision.
+      The starting price shown is for Studio apartments. Prices for 1, 2, 3, 3.5, 4 and 4.5 BHK homes are available on request. Buyers can enquire about the <IntLink href="/offers" className="font-semibold">latest launch offers</IntLink>, apartment availability and detailed cost breakdown before making a purchase decision.
     </p>
   </section>
 </div>
@@ -117,7 +117,7 @@ export default function PriceListSection() {
     <h3 className="text-xl font-bold">Nikoo Homes 10 Maintenance Charges</h3>
 
     <p className="text-base leading-relaxed">
-      The <strong>Nikoo Homes 10 Maintenance Charges</strong> have not yet been officially provided. The maintenance amount will need to be confirmed through the developer's final cost sheet or the applicable maintenance agreement.
+      The <IntLink href="/maintenance-charges-monthly-and-annual-cost" className="font-semibold"><strong>Nikoo Homes 10 Maintenance Charges</strong></IntLink> have not yet been officially provided. The maintenance amount will need to be confirmed through the developer's final cost sheet or the applicable maintenance agreement.
     </p>
 
     <p className="text-base leading-relaxed">
@@ -149,7 +149,7 @@ export default function PriceListSection() {
     </p>
 
     <ul className="list-disc space-y-2 pl-6">
-      <li><strong>GST:</strong> Applicable GST, if any, depends on the construction and occupancy status of the residential property and prevailing government regulations.</li>
+      <li><strong>GST:</strong> Applicable <IntLink href="/gst-stamp-duty-and-registration-charges" className="font-semibold">GST</IntLink>, if any, depends on the construction and occupancy status of the residential property and prevailing government regulations.</li>
       <li><strong>Stamp Duty:</strong> Payable to the Karnataka government during property registration, as per the applicable rates and rules.</li>
       <li><strong>Registration Fee:</strong> A government fee payable for registering the property sale deed in the buyer's name.</li>
       <li><strong>Property Tax:</strong> Annual tax payable to the relevant local authority after the property becomes liable for assessment.</li>

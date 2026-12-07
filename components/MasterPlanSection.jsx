@@ -185,7 +185,7 @@ export default function MasterPlanSection() {
     </p>
 
     <p className="text-base leading-relaxed">
-      Parking facilities are included as part of the residential development. Buyers should verify the parking allocation, parking type, visitor parking provisions and vehicle access arrangements in the final project plans.
+      Parking facilities are included as part of the residential development. Buyers should verify the parking allocation, parking type, visitor parking provisions and vehicle access arrangements in the final <IntLink href="/project-plan" className="font-semibold">project plans</IntLink>.
     </p>
   </section>
 

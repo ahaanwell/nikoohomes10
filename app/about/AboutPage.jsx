@@ -16,7 +16,7 @@ function AboutPage() {
               A proposed residential project at Bhartiya City
             </h2>
             <p>
-              <a href="https://www.nikoohome10.in/"><strong>Nikoo Homes 10</strong></a> is a proposed apartment development within
+              <IntLink href="/"><strong>Nikoo Homes 10</strong></IntLink> is a proposed apartment development within
               Bhartiya City township in Thanisandra, North Bangalore. The
               project information currently available describes a
               6.8-acre site with 580 apartments across four towers and a
@@ -29,7 +29,9 @@ function AboutPage() {
               final offer: apartment size, floor, tower, availability and
               applicable charges can affect the final cost. Confirm every
               project detail using the latest official documents before making
-              a purchase decision.
+              a purchase decision. Learn more about the{" "}
+              <IntLink href="/bhartiya-city-developers" className="font-semibold"><strong>Bhartiya City developer</strong></IntLink>{" "}
+              and view <IntLink href="/project-updates" className="font-semibold"><strong>Nikoo Homes 10 project updates</strong></IntLink>.
             </p>
           </section>
 

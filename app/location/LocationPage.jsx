@@ -23,7 +23,8 @@ function LocationPage() {
               supplied project information include Manyata Tech Park, Bhartiya
               Mall of Bengaluru, Chaman Bhartiya School and REVA University.
               Verify exact distances, access roads and travel times before
-              making a decision.
+              making a decision. You can also review <IntLink href="/connectivity"><strong>Nikoo Homes 10 connectivity</strong></IntLink>
+              and <IntLink href="/thanisandra"><strong>Thanisandra project information</strong></IntLink>.
             </p>
             <p>
               Check current road and public-transport conditions for trips to
