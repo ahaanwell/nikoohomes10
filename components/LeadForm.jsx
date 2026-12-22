@@ -23,6 +23,7 @@ function LeadForm() {
       const { name, email, number, countryCode } = leadData;
   
       try {
+        console.log("[LeadForm] Starting lead submission");
         const res = await fetch("/api/leads", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -34,14 +35,21 @@ function LeadForm() {
           }),
         });
   
+        console.log("[LeadForm] API response", { status: res.status, ok: res.ok });
+        const payload = await res.json().catch(() => null);
+        console.log("[LeadForm] API payload", payload);
         if (!res.ok) {
-          throw new Error("Lead submission failed");
+          const configurationText = `\nConfig: host=${payload?.hostConfigured}, port=${payload?.portConfigured}, user=${payload?.userConfigured}, password=${payload?.passwordConfigured}`;
+          throw new Error(`${payload?.error || `Lead submission failed (${res.status})`}${configurationText}`);
         }
+        console.log("[LeadForm] Lead submission succeeded");
         alert("Enquiry Submitted Successfully");
         setLeadData({ name: "", email: "", number: "", countryCode: "+91" });
-      } catch {
-        alert("We could not submit your enquiry. Please try again.");
+      } catch (error) {
+        console.error("[LeadForm] Lead submission failed", error);
+        alert(error?.message || "We could not submit your enquiry. Please try again.");
       } finally {
+        console.log("[LeadForm] Lead submission finished");
         setLoading(false);
       }
     };

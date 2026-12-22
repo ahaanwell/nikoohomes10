@@ -38,6 +38,7 @@ export default function BrochureDownload({
     setLoading(true);
 
     try {
+      console.log("[BrochureDownload] Starting lead submission");
       const res = await fetch("/api/leads", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -46,14 +47,21 @@ export default function BrochureDownload({
         }),
       });
 
+      console.log("[BrochureDownload] API response", { status: res.status, ok: res.ok });
+      const payload = await res.json().catch(() => null);
+      console.log("[BrochureDownload] API payload", payload);
       if (!res.ok) {
-        throw new Error("Lead submission failed");
+        const configurationText = `\nConfig: host=${payload?.hostConfigured}, port=${payload?.portConfigured}, user=${payload?.userConfigured}, password=${payload?.passwordConfigured}`;
+        throw new Error(`${payload?.error || `Lead submission failed (${res.status})`}${configurationText}`);
       }
+      console.log("[BrochureDownload] Lead submission succeeded");
       alert("Enquiry Submitted Successfully");
       setLeadData({ name: "", email: "", number: "" });
-    } catch {
-      alert("We could not submit your enquiry. Please try again.");
+    } catch (error) {
+      console.error("[BrochureDownload] Lead submission failed", error);
+      alert(error?.message || "We could not submit your enquiry. Please try again.");
     } finally {
+      console.log("[BrochureDownload] Lead submission finished");
       setLoading(false);
     }
   };
