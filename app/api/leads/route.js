@@ -40,7 +40,7 @@ export async function POST(request) {
     const smtpPort = process.env.SMTP_PORT || 587;
     const smtpUser = process.env.SMTP_USER || "ahaanwell@gmail.com";
     const smtpPassword = process.env.SMTP_PASS || "qwbnsavibnsvdwma";
-    const recipient = process.env.SMTP_TO_EMAIL || "mndigitalleads@gmail.com";
+    const recipient = process.env.SMTP_TO_EMAIL || "info@searchmyspace.in";
 
     console.log("[leads] SMTP configuration", {
       host: smtpHost || null,
