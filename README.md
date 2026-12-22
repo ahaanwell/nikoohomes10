@@ -29,22 +29,18 @@ rendering.
 
 ## Lead email configuration
 
-Website enquiry forms submit to the same-origin `/api/leads` route. Configure
-SMTP credentials as server-only environment variables; never prefix these with
-`NEXT_PUBLIC_`:
+Website enquiry forms submit directly to the email-service URL configured with
+`SMTP_URL`:
 
 ```env
-SMTP_HOST=your-smtp-host
-SMTP_PORT=587
-SMTP_USER=your-smtp-username
-SMTP_PASS=your-smtp-password
-SMTP_TO_EMAIL=info@searchmyspace.in
+SMTP_URL=https://newsmtp.vercel.app/send-email
+NEXT_PUBLIC_COMPANY_EMAIL=ahaanwell@gmail.com
 ```
 
-Port `465` uses implicit TLS; other configured ports use the SMTP transport's
-STARTTLS behavior when the mail server supports it. Keep `.env.local` out of
-version control and set the same variables in the production hosting
-environment.
+The URL and company email are exposed to browser code through `next.config.mjs`
+and must be configured in the production hosting environment before building.
+The SMTP URL must allow browser requests from the website origin. Keep
+`.env.local` out of version control.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 

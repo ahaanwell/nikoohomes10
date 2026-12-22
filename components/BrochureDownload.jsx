@@ -38,30 +38,28 @@ export default function BrochureDownload({
     setLoading(true);
 
     try {
-      console.log("[BrochureDownload] Starting lead submission");
-      const res = await fetch("/api/leads", {
+      const res = await fetch(process.env.SMTP_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          ...leadData,
+          name: leadData.name,
+          email: leadData.email,
+          number: leadData.number,
+          country_code: leadData.countryCode ?? "",
+          company_email: process.env.NEXT_PUBLIC_COMPANY_EMAIL,
+          project_name: "Nikoo Homes 10",
         }),
       });
 
-      console.log("[BrochureDownload] API response", { status: res.status, ok: res.ok });
       const payload = await res.json().catch(() => null);
-      console.log("[BrochureDownload] API payload", payload);
       if (!res.ok) {
-        const configurationText = `\nConfig: host=${payload?.hostConfigured}, port=${payload?.portConfigured}, user=${payload?.userConfigured}, password=${payload?.passwordConfigured}`;
-        throw new Error(`${payload?.error || `Lead submission failed (${res.status})`}${configurationText}`);
+        throw new Error(payload?.error || `Lead submission failed (${res.status})`);
       }
-      console.log("[BrochureDownload] Lead submission succeeded");
       alert("Enquiry Submitted Successfully");
       setLeadData({ name: "", email: "", number: "" });
     } catch (error) {
-      console.error("[BrochureDownload] Lead submission failed", error);
       alert(error?.message || "We could not submit your enquiry. Please try again.");
     } finally {
-      console.log("[BrochureDownload] Lead submission finished");
       setLoading(false);
     }
   };

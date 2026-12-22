@@ -23,33 +23,28 @@ function LeadForm() {
       const { name, email, number, countryCode } = leadData;
   
       try {
-        console.log("[LeadForm] Starting lead submission");
-        const res = await fetch("/api/leads", {
+        const res = await fetch(process.env.SMTP_URL, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             name,
             email,
             number,
-            countryCode,
+            country_code: countryCode,
+            company_email: process.env.NEXT_PUBLIC_COMPANY_EMAIL,
+            project_name: "Nikoo Homes 10",
           }),
         });
   
-        console.log("[LeadForm] API response", { status: res.status, ok: res.ok });
         const payload = await res.json().catch(() => null);
-        console.log("[LeadForm] API payload", payload);
         if (!res.ok) {
-          const configurationText = `\nConfig: host=${payload?.hostConfigured}, port=${payload?.portConfigured}, user=${payload?.userConfigured}, password=${payload?.passwordConfigured}`;
-          throw new Error(`${payload?.error || `Lead submission failed (${res.status})`}${configurationText}`);
+          throw new Error(payload?.error || `Lead submission failed (${res.status})`);
         }
-        console.log("[LeadForm] Lead submission succeeded");
         alert("Enquiry Submitted Successfully");
         setLeadData({ name: "", email: "", number: "", countryCode: "+91" });
       } catch (error) {
-        console.error("[LeadForm] Lead submission failed", error);
         alert(error?.message || "We could not submit your enquiry. Please try again.");
       } finally {
-        console.log("[LeadForm] Lead submission finished");
         setLoading(false);
       }
     };

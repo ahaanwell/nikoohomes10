@@ -11,7 +11,7 @@ const floorPlans = [
     alt: "Nikoo Homes 10 Studio floor plan",
   },
   {
-    id: 0,
+    id: 1,
     label: "1 BHK Floor Plan",
     image: "./images/floorplans/1bhk.webp",
     alt: "Nikoo Homes 10 1 BHK floor plan",

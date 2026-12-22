@@ -50,26 +50,23 @@ export default function LeadModal({
     const { name, email, number, countryCode } = leadData;
 
     try {
-      console.log("[LeadModal] Starting lead submission");
-      const res = await fetch("/api/leads", {
+      const res = await fetch(process.env.SMTP_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           name,
           email,
           number,
-          countryCode,
+          country_code: countryCode,
+          company_email: process.env.NEXT_PUBLIC_COMPANY_EMAIL,
+          project_name: "Nikoo Homes 10",
         }),
       });
 
-      console.log("[LeadModal] API response", { status: res.status, ok: res.ok });
       const payload = await res.json().catch(() => null);
-      console.log("[LeadModal] API payload", payload);
       if (!res.ok) {
-        const configurationText = `\nConfig: host=${payload?.hostConfigured}, port=${payload?.portConfigured}, user=${payload?.userConfigured}, password=${payload?.passwordConfigured}`;
-        throw new Error(`${payload?.error || `Lead submission failed (${res.status})`}${configurationText}`);
+        throw new Error(payload?.error || `Lead submission failed (${res.status})`);
       }
-      console.log("[LeadModal] Lead submission succeeded");
       alert("Enquiry Submitted Successfully");
       setLeadData({
         name: "",
@@ -79,10 +76,8 @@ export default function LeadModal({
       });
       onClose();
     } catch (error) {
-      console.error("[LeadModal] Lead submission failed", error);
       alert(error?.message || "We could not submit your enquiry. Please try again.");
     } finally {
-      console.log("[LeadModal] Lead submission finished");
       setLoading(false);
     }
   };
