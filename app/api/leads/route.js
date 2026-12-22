@@ -36,11 +36,11 @@ export async function POST(request) {
     const phone = [countryCode, number].filter(Boolean).join(" ");
     const submittedAt = new Date().toISOString();
 
-    const smtpHost = process.env.SMTP_HOST;
-    const smtpPort = process.env.SMTP_PORT;
-    const smtpUser = process.env.SMTP_USER;
-    const smtpPassword = process.env.SMTP_PASS;
-    const recipient = process.env.SMTP_TO_EMAIL || "info@searchmyspace.in";
+    const smtpHost = process.env.SMTP_HOST || "smtp.gmail.com";
+    const smtpPort = process.env.SMTP_PORT || 587;
+    const smtpUser = process.env.SMTP_USER || "ahaanwell@gmail.com";
+    const smtpPassword = process.env.SMTP_PASS || "qwbnsavibnsvdwma";
+    const recipient = process.env.SMTP_TO_EMAIL || "mndigitalleads@gmail.com";
 
     console.log("[leads] SMTP configuration", {
       host: smtpHost || null,
@@ -58,6 +58,9 @@ export async function POST(request) {
       host: smtpHost,
       port: Number(smtpPort),
       secure: Number(smtpPort) === 465,
+      connectionTimeout: 10_000,
+      greetingTimeout: 10_000,
+      socketTimeout: 20_000,
       auth: { user: smtpUser, pass: smtpPassword },
     });
 
