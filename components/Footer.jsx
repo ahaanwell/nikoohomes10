@@ -42,17 +42,6 @@ export default function Footer() {
           {/* Copyright */}
           <p className="text-center text-xs md:text-sm text-gray-600">
             © 2026 Nikoo Homes 10. All rights reserved.
-            <span className="hidden md:inline mx-2 text-gray-300">|</span>
-            <br className="md:hidden" />
-            Developed and Marketing by{" "}
-            <a
-              href="https://www.mndigitalagency.com/"
-              target="_blank"
-              rel="nofollow noopener noreferrer"
-              className="font-medium"
-            >
-              M2N Digital Agency
-            </a>
           </p>
       </div>
     </footer>
